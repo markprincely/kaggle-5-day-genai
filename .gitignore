@@ -1,0 +1,19 @@
+# Ignore the following
+
+# Apple .DS_Store directory
+.DS_Store
+
+#  - All day work Kaggle 
+day-*.ipynb
+
+#  - sample.db
+sample.d*
+
+#  - PDFs
+gemini.pdf
+
+#  - Email Project Files and Directories
+email/
+
+#  - Conda environments 
+environments/
